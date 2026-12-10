@@ -162,6 +162,19 @@ flutter:
     - family: GestureIcons
       fonts:
         - asset: assets/gestures.ttf
+    - family: Barlow
+      fonts:
+        - asset: assets/fonts/Barlow-Regular.ttf
+    - family: BarlowCondensed
+      fonts:
+        - asset: assets/fonts/BarlowCondensed-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/BarlowCondensed-Bold.ttf
+          weight: 700
+    - family: STMicrosquare
+      fonts:
+        - asset: assets/fonts/st-microsquare-ex-bold.ttf
+          weight: 900
     - family: Tabbar
       fonts:
         - asset: assets/tabbar.ttf
