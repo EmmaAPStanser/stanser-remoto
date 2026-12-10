@@ -86,6 +86,11 @@ jobs:
       uses: KyleMayes/install-llvm-action@ebc0426251bc40c7cd31162802432c68818ab8f0
       with:
         version: ${{ env.LLVM_VERSION }}
+    - name: Install unzip (flutter-action lo necesita; la imagen windows-2022 ya no lo trae)
+      shell: pwsh
+      run: |
+        choco install unzip -y --no-progress
+        "C:\ProgramData\chocolatey\bin" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
     - name: Install flutter
       id: flutter
       uses: subosito/flutter-action@2783a3f08e1baf891508463f8c6653c258246225
