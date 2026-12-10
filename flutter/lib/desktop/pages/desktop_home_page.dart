@@ -239,7 +239,7 @@ class _DesktopHomePageState extends State<DesktopHomePage>
                           contentPadding: EdgeInsets.only(top: 10, bottom: 10),
                         ),
                         style: TextStyle(
-                          fontSize: 22,
+                          fontSize: 17,
                           fontFamily: 'STMicrosquare', // ID con tipografía Stanser
                           color: Theme.of(context).brightness == Brightness.dark ? MyTheme.idColor : MyTheme.accent,
                         ),
@@ -338,7 +338,7 @@ class _DesktopHomePageState extends State<DesktopHomePage>
                               contentPadding:
                                   EdgeInsets.only(top: 14, bottom: 10),
                             ),
-                            style: TextStyle(fontSize: 15, fontFamily: 'STMicrosquare'),
+                            style: TextStyle(fontSize: 12, fontFamily: 'STMicrosquare'),
                           ).workaroundFreezeLinuxMint(),
                         ),
                       ),
